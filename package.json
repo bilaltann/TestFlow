@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@dodona/dolos": "^2.9.3",
+    "monaco-editor": "^0.55.1",
+    "ngx-monaco-editor-v2": "^21.1.4"
+  }
+}

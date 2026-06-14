@@ -1,0 +1,31 @@
+# ============================================================
+# TestFlow-UI - Angular .gitignore
+# ============================================================
+
+# ---------- Dependencies ----------
+node_modules/
+
+# ---------- Build Output ----------
+dist/
+.angular/cache/
+
+# ---------- Environment ----------
+src/environments/environment.prod.ts
+src/environments/environment.development.ts
+# environment.ts (base) repoda kalabilir, prod/dev dosyaları kalmasın
+
+# ---------- IDE ----------
+.vscode/
+.idea/
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+
+# ---------- Logs ----------
+npm-debug.log*
+yarn-error.log*
+
+# ---------- Misc ----------
+*.zip
+src.zip

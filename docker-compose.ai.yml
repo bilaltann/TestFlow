@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  codebert:
+    build: ./ai-services/codebert-detector
+    container_name: testflow-codebert-1
+    ports:
+      - "8001:8001"
+    volumes:
+      - "${USERPROFILE}/.cache/huggingface:/root/.cache/huggingface"
+    environment:
+      - TRANSFORMERS_OFFLINE=0
+      - HF_HUB_OFFLINE=0
+      - HF_ENDPOINT=https://hf-mirror.com
+    restart: unless-stopped

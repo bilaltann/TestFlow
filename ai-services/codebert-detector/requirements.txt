@@ -1,0 +1,12 @@
+# torch Dockerfile'da ayrı bir adımda yükleniyor (CPU-only, 184MB)
+# Bu dosyaya eklenmesine gerek yok — çift kontrol önlenir
+
+fastapi==0.115.0
+uvicorn==0.30.6
+transformers==4.44.2
+python-multipart==0.0.9
+huggingface-hub==0.24.7
+tokenizers==0.19.1
+safetensors==0.4.5
+numpy<2.0
+

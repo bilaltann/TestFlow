@@ -1,0 +1,76 @@
+# ============================================================
+# TestFlow - Root .gitignore
+# ============================================================
+
+# ---------- .NET / C# ----------
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+*.swp
+*.DS_Store
+[Dd]ebug/
+[Rr]elease/
+[Pp]ublish/
+*.nupkg
+*.snupkg
+*.log
+*.tmp
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ---------- Node (root package.json) ----------
+node_modules/
+
+# ---------- Environment & Secrets ----------
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+appsettings.Production.json
+secrets.json
+
+# ---------- Docker ----------
+# docker-compose.override.yml  <- gerekirse uncomment et
+*.pem
+*.key
+*.crt
+
+# ---------- IDE ----------
+.vscode/
+.idea/
+*.code-workspace
+
+# ---------- OS ----------
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ---------- Test / Coverage ----------
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# ---------- Python (test_codebert.py için) ----------
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+.pytest_cache/
+
+# ---------- Logs ----------
+logs/
+*.log
+npm-debug.log*
+
+
+piston/
