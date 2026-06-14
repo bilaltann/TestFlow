@@ -98,8 +98,25 @@ docker-compose -f docker-compose.ai.yml up -d --build
 *Alternatif olarak, `ai-services/codebert-detector` dizinine girip bağımlılıkları kurarak `python app.py` ile manuel de çalıştırabilirsiniz.*
 
 ### Adım 4: Piston Kod Çalıştırma Motorunu Başlatın
-Piston motorunun lokal ortamınızda `http://localhost:2000` portunda çalıştığından emin olun.
-*(Eğer docker üzerinde çalıştırıyorsanız: `docker run -d -p 2000:2000 engineer-man/piston` komutuyla hızlıca ayağa kaldırabilirsiniz).*
+Piston motoru `.gitignore` kapsamında olduğu için projeyi klonladığınızda `piston` klasörü gelmeyecektir. Piston motorunu lokal ortamınızda `http://localhost:2000` portunda çalıştırmak için iki yöntemden birini seçebilirsiniz:
+
+#### Yöntem A: Docker ile Çalıştırma (Önerilen)
+1. Piston konteynerini başlatın:
+   ```bash
+   docker run -d -p 2000:2000 --name testflow-piston engineer-man/piston
+   ```
+2. Piston motoruna Python 3.10 çalışma ortamını (run-time) yükleyin:
+   ```bash
+   curl -X POST http://localhost:2000/api/v2/packages -H "Content-Type: application/json" -d "{\"language\": \"python\", \"version\": \"3.10.0\"}"
+   ```
+
+#### Yöntem B: Yerel Klonlama ve Kurulum
+1. Piston deposunu doğrudan klonlayın:
+   ```bash
+   git clone https://github.com/engineer-man/piston.git
+   ```
+2. Piston'un kendi dokümantasyonundaki adımları izleyerek yerel kurulumunu tamamlayın.
+
 
 ### Adım 5: Backend API'yi Başlatın
 ```bash
